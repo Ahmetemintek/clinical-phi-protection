@@ -14,7 +14,7 @@ The initial focus is protecting user inputs before they reach the LLM. Future ex
 
 The project will initially focus on:
 
-- Benchmarking existing solutions: Presidio, GLiNER-PII and clinical transformer models.
+- Benchmarking existing solutions: Presidio and clinical transformer models.
 - Developing a common entity schema and standardised character-span representation.
 - Implementing entity reconciliation, including duplicate and overlapping entity handling.
 - Evaluating a hybrid detection approach combining general-purpose PII detection and clinical NLP models.

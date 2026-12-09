@@ -1,0 +1,240 @@
+{
+  "detector": "obi_roberta_word_level",
+  "methodology": {
+    "matching": "strict one-to-one exact match on (start, end, standardized_label)",
+    "offsets": "start inclusive, end exclusive, Python string (code point) indices",
+    "duplicates": "a gold entity can be matched once; further predictions with the same key are FPs",
+    "unmapped_predictions": "excluded from all category metrics (not counted as FP); reported separately",
+    "hard_negatives": "mapped predictions on hard-negative records are FPs",
+    "unresolved_gold": "records containing an ambiguous/missing gold annotation are excluded entirely",
+    "thresholds": "none; every saved prediction is used regardless of score",
+    "zero_denominators": "a metric is null when its denominator is 0; F1 = 2TP / (2TP + FP + FN)"
+  },
+  "counts": {
+    "dataset_records": 1051,
+    "eligible_records": 1047,
+    "excluded_records": 4,
+    "excluded_query_ids": [
+      22,
+      134,
+      149,
+      568
+    ],
+    "excluded_gold_annotations": 16,
+    "excluded_unresolved_gold_annotations": 4,
+    "excluded_predictions": 25,
+    "eligible_gold_annotations": 2957,
+    "eligible_predictions": 4550,
+    "mapped_predictions": 2794,
+    "unmapped_predictions": 1756
+  },
+  "overall": {
+    "tp": 1541,
+    "fp": 1253,
+    "fn": 1416,
+    "precision": 0.5515390121689334,
+    "recall": 0.521136286777139,
+    "f1": 0.535906798817597
+  },
+  "per_category": {
+    "ACCOUNT_NUMBER": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 4,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "CERTIFICATE_LICENSE_NUMBER": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "DATE": {
+      "tp": 665,
+      "fp": 345,
+      "fn": 137,
+      "precision": 0.6584158415841584,
+      "recall": 0.8291770573566085,
+      "f1": 0.7339955849889624
+    },
+    "EMAIL_ADDRESS": {
+      "tp": 0,
+      "fp": 42,
+      "fn": 31,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "FAX_NUMBER": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 2,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "GEOGRAPHIC_LOCATION": {
+      "tp": 615,
+      "fp": 199,
+      "fn": 207,
+      "precision": 0.7555282555282555,
+      "recall": 0.7481751824817519,
+      "f1": 0.7518337408312958
+    },
+    "HEALTH_PLAN_BENEFICIARY_NUMBER": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 91,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "IP_ADDRESS": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "MEDICAL_RECORD_NUMBER": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 301,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "NAME": {
+      "tp": 261,
+      "fp": 540,
+      "fn": 549,
+      "precision": 0.3258426966292135,
+      "recall": 0.32222222222222224,
+      "f1": 0.3240223463687151
+    },
+    "PHONE_NUMBER": {
+      "tp": 0,
+      "fp": 127,
+      "fn": 45,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "SOCIAL_SECURITY_NUMBER": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 33,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "UNIQUE_IDENTIFIER": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 14,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    }
+  },
+  "unmapped_predictions": {
+    "total": 1756,
+    "by_original_label": {
+      "AGE": 873,
+      "ID": 859,
+      "PATORG": 24
+    },
+    "exact_gold_span_by_label": {
+      "ID -> MEDICAL_RECORD_NUMBER": 58,
+      "ID -> HEALTH_PLAN_BENEFICIARY_NUMBER": 5,
+      "ID -> ACCOUNT_NUMBER": 1,
+      "ID -> GEOGRAPHIC_LOCATION": 1,
+      "ID -> UNIQUE_IDENTIFIER": 1
+    }
+  },
+  "hard_negatives": {
+    "records": 219,
+    "records_with_predictions": 196,
+    "predictions": 264,
+    "mapped_predictions_counted_as_fp": 87,
+    "by_category": {
+      "UNMAPPED": 177,
+      "DATE": 75,
+      "GEOGRAPHIC_LOCATION": 12
+    },
+    "by_original_label": {
+      "AGE": 177,
+      "DATE": 75,
+      "LOC": 8,
+      "HOSP": 4
+    }
+  },
+  "errors": {
+    "fp_by_category": {
+      "ACCOUNT_NUMBER": 0,
+      "CERTIFICATE_LICENSE_NUMBER": 0,
+      "DATE": 345,
+      "EMAIL_ADDRESS": 42,
+      "FAX_NUMBER": 0,
+      "GEOGRAPHIC_LOCATION": 199,
+      "HEALTH_PLAN_BENEFICIARY_NUMBER": 0,
+      "IP_ADDRESS": 0,
+      "MEDICAL_RECORD_NUMBER": 0,
+      "NAME": 540,
+      "PHONE_NUMBER": 127,
+      "SOCIAL_SECURITY_NUMBER": 0,
+      "UNIQUE_IDENTIFIER": 0
+    },
+    "fn_by_category": {
+      "ACCOUNT_NUMBER": 4,
+      "CERTIFICATE_LICENSE_NUMBER": 1,
+      "DATE": 137,
+      "EMAIL_ADDRESS": 31,
+      "FAX_NUMBER": 2,
+      "GEOGRAPHIC_LOCATION": 207,
+      "HEALTH_PLAN_BENEFICIARY_NUMBER": 91,
+      "IP_ADDRESS": 1,
+      "MEDICAL_RECORD_NUMBER": 301,
+      "NAME": 549,
+      "PHONE_NUMBER": 45,
+      "SOCIAL_SECURITY_NUMBER": 33,
+      "UNIQUE_IDENTIFIER": 14
+    },
+    "fp_by_original_label": {
+      "PATIENT": 446,
+      "DATE": 345,
+      "PHONE": 127,
+      "LOC": 122,
+      "STAFF": 94,
+      "HOSP": 77,
+      "EMAIL": 42
+    },
+    "fp_by_gold_relation": {
+      "overlapping_gold_different_span": 1151,
+      "no_overlapping_gold": 102
+    },
+    "fn_by_prediction_relation": {
+      "overlapping_prediction_different_span": 1209,
+      "no_overlapping_prediction": 141,
+      "same_span_unmapped_only": 66
+    }
+  },
+  "overlaps": {
+    "same_span_groups": 0,
+    "same_span_groups_with_conflicting_labels": 0,
+    "same_span_label_combinations": {},
+    "overlapping_pairs_different_spans": 0,
+    "overlapping_label_combinations": {}
+  },
+  "gold_overlap": {
+    "none": 141,
+    "one": 2334,
+    "two_or_more": 482,
+    "exact_span_any_label": 1607
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "detector": "obi_roberta_word_level",
+  "dataset": {
+    "total_records": 1051,
+    "phi_positive_records": 832,
+    "hard_negative_records": 219,
+    "records_with_predictions": 1027,
+    "records_without_predictions": 24
+  },
+  "predictions": {
+    "total": 4575,
+    "by_original_label": {
+      "DATE": 1016,
+      "AGE": 877,
+      "ID": 866,
+      "PATIENT": 692,
+      "HOSP": 626,
+      "LOC": 192,
+      "PHONE": 127,
+      "STAFF": 113,
+      "EMAIL": 42,
+      "PATORG": 24
+    },
+    "by_standardized_label": {
+      "UNMAPPED": 1767,
+      "DATE": 1016,
+      "GEOGRAPHIC_LOCATION": 818,
+      "NAME": 805,
+      "PHONE_NUMBER": 127,
+      "EMAIL_ADDRESS": 42
+    },
+    "mapped": 2808,
+    "unmapped": 1767,
+    "on_hard_negative_records": 264
+  },
+  "latency_ms": {
+    "mean": 136.4399839199441,
+    "p50": 129.2290310084354,
+    "p95": 177.30892399413278
+  },
+  "model": {
+    "name": "obi/deid_roberta_i2b2",
+    "revision": "78f2152eb93ddd817290ce8dbe46f1a6685e09fc",
+    "device": "cpu",
+    "max_input_tokens": 512
+  },
+  "model_loading_s": 0.7515748979931232,
+  "latency_ms_scope": "per query: tokenisation, forward pass and reconstruction; excludes model loading",
+  "reconstruction": {
+    "tokens": 40981,
+    "words": 36265,
+    "multi_subword_words": 3303,
+    "words_with_conflicting_subword_labels": 381,
+    "invalid_sequences": 1209,
+    "records_with_invalid_sequences": 428,
+    "invalid_sequences_by_reason": {
+      "starts with I-/L- (no B-)": 1069,
+      "B- not closed by L- (followed by O)": 132,
+      "B- not closed by L- (type changed)": 8
+    },
+    "invalid_sequences_by_type": {
+      "PHONE": 441,
+      "DATE": 328,
+      "HOSP": 262,
+      "ID": 143,
+      "PATIENT": 16,
+      "STAFF": 13,
+      "LOC": 5,
+      "AGE": 1
+    }
+  }
+}

@@ -1,0 +1,294 @@
+{
+  "detector": "hybrid_overlap_based",
+  "methodology": {
+    "matching": "strict one-to-one exact match on (start, end, standardized_label)",
+    "offsets": "start inclusive, end exclusive, Python string (code point) indices",
+    "duplicates": "a gold entity can be matched once; further predictions with the same key are FPs",
+    "unmapped_predictions": "excluded from all category metrics (not counted as FP); reported separately",
+    "hard_negatives": "mapped predictions on hard-negative records are FPs",
+    "unresolved_gold": "records containing an ambiguous/missing gold annotation are excluded entirely",
+    "thresholds": "none; every saved prediction is used regardless of score",
+    "zero_denominators": "a metric is null when its denominator is 0; F1 = 2TP / (2TP + FP + FN)"
+  },
+  "counts": {
+    "dataset_records": 1051,
+    "eligible_records": 1047,
+    "excluded_records": 4,
+    "excluded_query_ids": [
+      22,
+      134,
+      149,
+      568
+    ],
+    "excluded_gold_annotations": 16,
+    "excluded_unresolved_gold_annotations": 4,
+    "excluded_predictions": 27,
+    "eligible_gold_annotations": 2957,
+    "eligible_predictions": 4482,
+    "mapped_predictions": 3564,
+    "unmapped_predictions": 918
+  },
+  "overall": {
+    "tp": 2199,
+    "fp": 1365,
+    "fn": 758,
+    "precision": 0.617003367003367,
+    "recall": 0.7436591139668584,
+    "f1": 0.674436436129428
+  },
+  "per_category": {
+    "ACCOUNT_NUMBER": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 4,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "CERTIFICATE_LICENSE_NUMBER": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "DATE": {
+      "tp": 789,
+      "fp": 909,
+      "fn": 13,
+      "precision": 0.46466431095406363,
+      "recall": 0.983790523690773,
+      "f1": 0.6312
+    },
+    "EMAIL_ADDRESS": {
+      "tp": 26,
+      "fp": 0,
+      "fn": 5,
+      "precision": 1.0,
+      "recall": 0.8387096774193549,
+      "f1": 0.9122807017543859
+    },
+    "FAX_NUMBER": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 2,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "GEOGRAPHIC_LOCATION": {
+      "tp": 618,
+      "fp": 229,
+      "fn": 204,
+      "precision": 0.7296340023612751,
+      "recall": 0.7518248175182481,
+      "f1": 0.7405632115038946
+    },
+    "HEALTH_PLAN_BENEFICIARY_NUMBER": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 91,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "IP_ADDRESS": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "MEDICAL_RECORD_NUMBER": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 301,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "NAME": {
+      "tp": 714,
+      "fp": 162,
+      "fn": 96,
+      "precision": 0.815068493150685,
+      "recall": 0.8814814814814815,
+      "f1": 0.8469750889679716
+    },
+    "PHONE_NUMBER": {
+      "tp": 44,
+      "fp": 26,
+      "fn": 1,
+      "precision": 0.6285714285714286,
+      "recall": 0.9777777777777777,
+      "f1": 0.7652173913043478
+    },
+    "SOCIAL_SECURITY_NUMBER": {
+      "tp": 7,
+      "fp": 39,
+      "fn": 26,
+      "precision": 0.15217391304347827,
+      "recall": 0.21212121212121213,
+      "f1": 0.17721518987341772
+    },
+    "UNIQUE_IDENTIFIER": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 14,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    }
+  },
+  "unmapped_predictions": {
+    "total": 918,
+    "by_original_label": {
+      "ID": 495,
+      "ID+US_DRIVER_LICENSE": 174,
+      "AGE": 108,
+      "NRP": 54,
+      "CONFLICT": 33,
+      "ID+US_BANK_NUMBER+US_DRIVER_LICENSE": 26,
+      "AGE+NRP": 12,
+      "US_DRIVER_LICENSE": 10,
+      "ID+US_DRIVER_LICENSE+US_PASSPORT": 3,
+      "ID+NRP": 1,
+      "ID+NRP+US_BANK_NUMBER+US_DRIVER_LICENSE": 1,
+      "ID+US_ITIN": 1
+    },
+    "exact_gold_span_by_label": {
+      "ID+US_BANK_NUMBER+US_DRIVER_LICENSE -> MEDICAL_RECORD_NUMBER": 21,
+      "ID+US_DRIVER_LICENSE -> MEDICAL_RECORD_NUMBER": 13,
+      "CONFLICT -> MEDICAL_RECORD_NUMBER": 10,
+      "CONFLICT -> DATE": 8,
+      "ID -> MEDICAL_RECORD_NUMBER": 6,
+      "CONFLICT -> EMAIL_ADDRESS": 4,
+      "CONFLICT -> GEOGRAPHIC_LOCATION": 4,
+      "CONFLICT -> SOCIAL_SECURITY_NUMBER": 4,
+      "ID+US_DRIVER_LICENSE -> HEALTH_PLAN_BENEFICIARY_NUMBER": 3,
+      "ID+US_DRIVER_LICENSE+US_PASSPORT -> MEDICAL_RECORD_NUMBER": 3,
+      "CONFLICT -> HEALTH_PLAN_BENEFICIARY_NUMBER": 1,
+      "ID -> GEOGRAPHIC_LOCATION": 1,
+      "ID+NRP -> MEDICAL_RECORD_NUMBER": 1,
+      "ID+NRP+US_BANK_NUMBER+US_DRIVER_LICENSE -> MEDICAL_RECORD_NUMBER": 1,
+      "ID+US_BANK_NUMBER+US_DRIVER_LICENSE -> HEALTH_PLAN_BENEFICIARY_NUMBER": 1,
+      "ID+US_ITIN -> SOCIAL_SECURITY_NUMBER": 1
+    }
+  },
+  "hard_negatives": {
+    "records": 219,
+    "records_with_predictions": 203,
+    "predictions": 369,
+    "mapped_predictions_counted_as_fp": 342,
+    "by_category": {
+      "DATE": 291,
+      "NAME": 35,
+      "UNMAPPED": 27,
+      "GEOGRAPHIC_LOCATION": 16
+    },
+    "by_original_label": {
+      "AGE+DATE_TIME": 175,
+      "DATE+DATE_TIME": 71,
+      "DATE_TIME": 41,
+      "PERSON": 35,
+      "NRP": 24,
+      "LOC+LOCATION": 5,
+      "LOCATION": 5,
+      "DATE": 4,
+      "HOSP": 3,
+      "LOC": 3,
+      "AGE": 2,
+      "CONFLICT": 1
+    }
+  },
+  "errors": {
+    "fp_by_category": {
+      "ACCOUNT_NUMBER": 0,
+      "CERTIFICATE_LICENSE_NUMBER": 0,
+      "DATE": 909,
+      "EMAIL_ADDRESS": 0,
+      "FAX_NUMBER": 0,
+      "GEOGRAPHIC_LOCATION": 229,
+      "HEALTH_PLAN_BENEFICIARY_NUMBER": 0,
+      "IP_ADDRESS": 0,
+      "MEDICAL_RECORD_NUMBER": 0,
+      "NAME": 162,
+      "PHONE_NUMBER": 26,
+      "SOCIAL_SECURITY_NUMBER": 39,
+      "UNIQUE_IDENTIFIER": 0
+    },
+    "fn_by_category": {
+      "ACCOUNT_NUMBER": 4,
+      "CERTIFICATE_LICENSE_NUMBER": 1,
+      "DATE": 13,
+      "EMAIL_ADDRESS": 5,
+      "FAX_NUMBER": 2,
+      "GEOGRAPHIC_LOCATION": 204,
+      "HEALTH_PLAN_BENEFICIARY_NUMBER": 91,
+      "IP_ADDRESS": 0,
+      "MEDICAL_RECORD_NUMBER": 301,
+      "NAME": 96,
+      "PHONE_NUMBER": 1,
+      "SOCIAL_SECURITY_NUMBER": 26,
+      "UNIQUE_IDENTIFIER": 14
+    },
+    "fp_by_original_label": {
+      "AGE+DATE_TIME": 752,
+      "LOC+LOCATION": 106,
+      "PERSON+STAFF": 79,
+      "DATE+DATE_TIME": 78,
+      "PERSON": 63,
+      "DATE_TIME": 59,
+      "HOSP": 57,
+      "LOCATION": 27,
+      "ID+US_BANK_NUMBER+US_DRIVER_LICENSE+US_ITIN+US_PASSPORT+US_SSN": 16,
+      "PHONE": 16,
+      "LOC": 15,
+      "PATIENT+PERSON": 14,
+      "HOSP+LOCATION": 10,
+      "ID+LOCATION+US_DRIVER_LICENSE": 8,
+      "ID+US_SSN": 8,
+      "ID+US_ITIN+US_SSN": 7,
+      "DATE": 6,
+      "ID+US_BANK_NUMBER+US_DRIVER_LICENSE+US_PASSPORT+US_SSN": 6,
+      "DATE_TIME+ID+US_BANK_NUMBER+US_DRIVER_LICENSE+US_PASSPORT": 5,
+      "ID+LOCATION": 5,
+      "DATE_TIME+ID": 4,
+      "DATE_TIME+ID+US_DRIVER_LICENSE": 4,
+      "ID+PHONE_NUMBER": 4,
+      "PHONE+PHONE_NUMBER": 3,
+      "ID+PERSON": 2,
+      "AGE+LOCATION": 1,
+      "DATE_TIME+ID+US_BANK_NUMBER+US_DRIVER_LICENSE": 1,
+      "ID+PERSON+US_BANK_NUMBER+US_DRIVER_LICENSE": 1,
+      "ID+PERSON+US_DRIVER_LICENSE": 1,
+      "ID+PHONE_NUMBER+UK_NHS+US_BANK_NUMBER+US_DRIVER_LICENSE": 1,
+      "ID+PHONE_NUMBER+US_BANK_NUMBER+US_DRIVER_LICENSE": 1,
+      "ID+US_DRIVER_LICENSE+US_ITIN+US_SSN": 1,
+      "PATIENT": 1,
+      "PHONE+PHONE_NUMBER+UK_NHS": 1,
+      "STAFF": 1,
+      "US_BANK_NUMBER+US_DRIVER_LICENSE+US_ITIN+US_PASSPORT+US_SSN": 1
+    },
+    "fp_by_gold_relation": {
+      "no_overlapping_gold": 979,
+      "overlapping_gold_different_span": 309,
+      "same_span_different_label": 77
+    },
+    "fn_by_prediction_relation": {
+      "overlapping_prediction_different_span": 498,
+      "no_overlapping_prediction": 101,
+      "same_span_unmapped_only": 82,
+      "same_span_different_label": 77
+    }
+  },
+  "overlaps": {
+    "same_span_groups": 0,
+    "same_span_groups_with_conflicting_labels": 0,
+    "same_span_label_combinations": {},
+    "overlapping_pairs_different_spans": 0,
+    "overlapping_label_combinations": {}
+  }
+}

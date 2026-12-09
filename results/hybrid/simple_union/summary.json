@@ -1,0 +1,78 @@
+{
+  "detector": "hybrid_simple_union",
+  "dataset": {
+    "total_records": 1051,
+    "phi_positive_records": 832,
+    "hard_negative_records": 219,
+    "records_with_predictions": 1035,
+    "records_without_predictions": 16
+  },
+  "predictions": {
+    "total": 7168,
+    "by_original_label": {
+      "DATE_TIME": 1621,
+      "AGE": 877,
+      "ID": 632,
+      "DATE": 607,
+      "PERSON": 571,
+      "HOSP": 520,
+      "PATIENT": 445,
+      "DATE+DATE_TIME": 409,
+      "PATIENT+PERSON": 247,
+      "ID+US_DRIVER_LICENSE": 174,
+      "LOC+LOCATION": 168,
+      "PHONE": 127,
+      "HOSP+LOCATION": 106,
+      "LOCATION": 87,
+      "NRP": 76,
+      "PERSON+STAFF": 70,
+      "PHONE_NUMBER": 59,
+      "US_SSN": 57,
+      "STAFF": 43,
+      "EMAIL": 42,
+      "URL": 34,
+      "EMAIL_ADDRESS": 30,
+      "ID+US_BANK_NUMBER+US_DRIVER_LICENSE": 30,
+      "US_DRIVER_LICENSE": 28,
+      "LOC": 24,
+      "PATORG": 24,
+      "US_ITIN": 18,
+      "ID+US_BANK_NUMBER+US_DRIVER_LICENSE+US_ITIN+US_PASSPORT": 16,
+      "ID+US_BANK_NUMBER+US_DRIVER_LICENSE+US_PASSPORT": 13,
+      "UK_NHS": 6,
+      "US_DRIVER_LICENSE+US_PASSPORT": 3,
+      "ID+UK_NHS+US_BANK_NUMBER+US_DRIVER_LICENSE": 1,
+      "IP_ADDRESS": 1,
+      "US_BANK_NUMBER+US_DRIVER_LICENSE": 1,
+      "US_BANK_NUMBER+US_DRIVER_LICENSE+US_ITIN+US_PASSPORT": 1
+    },
+    "by_standardized_label": {
+      "DATE": 2637,
+      "UNMAPPED": 1934,
+      "NAME": 1376,
+      "GEOGRAPHIC_LOCATION": 905,
+      "PHONE_NUMBER": 186,
+      "EMAIL_ADDRESS": 72,
+      "SOCIAL_SECURITY_NUMBER": 57,
+      "IP_ADDRESS": 1
+    },
+    "mapped": 5234,
+    "unmapped": 1934,
+    "on_hard_negative_records": 554
+  },
+  "latency_ms": {
+    "mean": 0.05547547012657905,
+    "p50": 0.0533540005562827,
+    "p95": 0.09661650256020948
+  },
+  "hybrid": {
+    "strategy": "simple_union",
+    "input_presidio_predictions": 3940,
+    "input_obi_predictions": 4575,
+    "entities_with_multiple_sources": 1234,
+    "entities_with_conflict": 0,
+    "conflict_label_pairs": {},
+    "conflict_labels": {},
+    "latency_ms_scope": "per query: reconciliation only; excludes Presidio and OBI inference"
+  }
+}

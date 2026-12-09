@@ -1,0 +1,75 @@
+{
+  "detector": "hybrid_confidence_based",
+  "dataset": {
+    "total_records": 1051,
+    "phi_positive_records": 832,
+    "hard_negative_records": 219,
+    "records_with_predictions": 1035,
+    "records_without_predictions": 16
+  },
+  "predictions": {
+    "total": 4767,
+    "by_original_label": {
+      "DATE": 1012,
+      "AGE": 877,
+      "ID": 864,
+      "PATIENT": 692,
+      "HOSP": 616,
+      "LOC": 188,
+      "PHONE": 115,
+      "STAFF": 110,
+      "PERSON": 76,
+      "DATE_TIME": 71,
+      "NRP": 54,
+      "LOCATION": 43,
+      "EMAIL_ADDRESS": 30,
+      "US_DRIVER_LICENSE": 10,
+      "UK_NHS": 7,
+      "US_BANK_NUMBER": 1,
+      "US_ITIN": 1
+    },
+    "by_standardized_label": {
+      "UNMAPPED": 1814,
+      "DATE": 1083,
+      "NAME": 878,
+      "GEOGRAPHIC_LOCATION": 847,
+      "PHONE_NUMBER": 115,
+      "EMAIL_ADDRESS": 30
+    },
+    "mapped": 2953,
+    "unmapped": 1814,
+    "on_hard_negative_records": 369
+  },
+  "latency_ms": {
+    "mean": 0.15762667430019348,
+    "p50": 0.06825999298598617,
+    "p95": 0.17106650193454698
+  },
+  "hybrid": {
+    "strategy": "confidence_based",
+    "input_presidio_predictions": 3940,
+    "input_obi_predictions": 4575,
+    "entities_with_multiple_sources": 3312,
+    "entities_with_conflict": 39,
+    "conflict_label_pairs": {
+      "DATE+PHONE_NUMBER": 8,
+      "DATE+SOCIAL_SECURITY_NUMBER": 7,
+      "GEOGRAPHIC_LOCATION+NAME": 7,
+      "PHONE_NUMBER+SOCIAL_SECURITY_NUMBER": 6,
+      "DATE+NAME": 4,
+      "EMAIL_ADDRESS+GEOGRAPHIC_LOCATION": 3,
+      "DATE+GEOGRAPHIC_LOCATION": 2,
+      "EMAIL_ADDRESS+GEOGRAPHIC_LOCATION+NAME": 1,
+      "GEOGRAPHIC_LOCATION+PHONE_NUMBER": 1
+    },
+    "conflict_labels": {
+      "DATE": 21,
+      "PHONE_NUMBER": 15,
+      "GEOGRAPHIC_LOCATION": 14,
+      "SOCIAL_SECURITY_NUMBER": 13,
+      "NAME": 12,
+      "EMAIL_ADDRESS": 4
+    },
+    "latency_ms_scope": "per query: reconciliation only; excludes Presidio and OBI inference"
+  }
+}

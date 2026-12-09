@@ -1,0 +1,83 @@
+{
+  "detector": "hybrid_detector_priority",
+  "dataset": {
+    "total_records": 1051,
+    "phi_positive_records": 832,
+    "hard_negative_records": 219,
+    "records_with_predictions": 1035,
+    "records_without_predictions": 16
+  },
+  "predictions": {
+    "total": 6068,
+    "by_original_label": {
+      "DATE": 1016,
+      "PERSON": 888,
+      "AGE": 877,
+      "ID": 866,
+      "DATE_TIME": 842,
+      "HOSP": 626,
+      "US_DRIVER_LICENSE": 267,
+      "LOC": 192,
+      "NRP": 76,
+      "US_BANK_NUMBER": 62,
+      "PHONE_NUMBER": 59,
+      "US_SSN": 57,
+      "LOCATION": 50,
+      "US_ITIN": 35,
+      "URL": 34,
+      "US_PASSPORT": 33,
+      "EMAIL_ADDRESS": 30,
+      "PATORG": 24,
+      "PHONE": 23,
+      "UK_NHS": 7,
+      "STAFF": 2,
+      "IP_ADDRESS": 1,
+      "PATIENT": 1
+    },
+    "by_standardized_label": {
+      "UNMAPPED": 2281,
+      "DATE": 1858,
+      "NAME": 891,
+      "GEOGRAPHIC_LOCATION": 868,
+      "PHONE_NUMBER": 82,
+      "SOCIAL_SECURITY_NUMBER": 57,
+      "EMAIL_ADDRESS": 30,
+      "IP_ADDRESS": 1
+    },
+    "mapped": 3787,
+    "unmapped": 2281,
+    "on_hard_negative_records": 545
+  },
+  "latency_ms": {
+    "mean": 0.09472306847289208,
+    "p50": 0.09260499791707844,
+    "p95": 0.1553250040160492
+  },
+  "hybrid": {
+    "strategy": "detector_priority",
+    "input_presidio_predictions": 3940,
+    "input_obi_predictions": 4575,
+    "entities_with_multiple_sources": 2263,
+    "entities_with_conflict": 105,
+    "conflict_label_pairs": {
+      "DATE+SOCIAL_SECURITY_NUMBER": 24,
+      "GEOGRAPHIC_LOCATION+NAME": 19,
+      "PHONE_NUMBER+SOCIAL_SECURITY_NUMBER": 14,
+      "DATE+PHONE_NUMBER": 13,
+      "DATE+NAME": 11,
+      "EMAIL_ADDRESS+GEOGRAPHIC_LOCATION": 9,
+      "DATE+GEOGRAPHIC_LOCATION": 6,
+      "EMAIL_ADDRESS+GEOGRAPHIC_LOCATION+NAME": 6,
+      "GEOGRAPHIC_LOCATION+PHONE_NUMBER": 3
+    },
+    "conflict_labels": {
+      "DATE": 54,
+      "GEOGRAPHIC_LOCATION": 43,
+      "SOCIAL_SECURITY_NUMBER": 38,
+      "NAME": 36,
+      "PHONE_NUMBER": 30,
+      "EMAIL_ADDRESS": 15
+    },
+    "latency_ms_scope": "per query: reconciliation only; excludes Presidio and OBI inference"
+  }
+}

@@ -1,0 +1,492 @@
+{
+  "AGE": [
+    {
+      "query_id": 676,
+      "query": "Recommended vaccination schedule for a 6-month-old baby, Emily R., who was born on December 15th, 2022 at Seattle Children's Hospital?",
+      "detected_text": "month",
+      "original_label": "AGE",
+      "standardized_label": null,
+      "start": 41,
+      "end": 46,
+      "score": 0.8963115215301514
+    },
+    {
+      "query_id": 107,
+      "query": "\"Latest CDC guidelines for treating Hepatitis C in a 33-year-old pregnant woman, referred by Dr. Anna Smith, appointment on August 8, 2021.\"",
+      "detected_text": "33",
+      "original_label": "AGE",
+      "standardized_label": null,
+      "start": 53,
+      "end": 55,
+      "score": 0.9999055862426758
+    },
+    {
+      "query_id": 41,
+      "query": "Current AHA guidelines for managing atrial fibrillation in a 69-year-old female, Julia Smith, treated at NY Presbyterian on April 20th, 2024?",
+      "detected_text": "69",
+      "original_label": "AGE",
+      "standardized_label": null,
+      "start": 61,
+      "end": 63,
+      "score": 0.9999501705169678
+    },
+    {
+      "query_id": 92,
+      "query": "Latest treatment options for stage 4 lung cancer in a 68-year-old male presented at Johns Hopkins Hospital, Baltimore, referenced as patient MRN: 5432-2109?",
+      "detected_text": "68",
+      "original_label": "AGE",
+      "standardized_label": null,
+      "start": 54,
+      "end": 56,
+      "score": 0.9999569654464722
+    },
+    {
+      "query_id": 10,
+      "query": "Management guidelines for a 62-year-old male with newly diagnosed COPD, Robert S., who visited our New York clinic on September 10, 2023 (MRN: 112-45-789)?",
+      "detected_text": "62",
+      "original_label": "AGE",
+      "standardized_label": null,
+      "start": 28,
+      "end": 30,
+      "score": 0.9999649524688721
+    }
+  ],
+  "DATE": [
+    {
+      "query_id": 29,
+      "query": "tx protocol for 59yo male w/ hx of HTN & DM, observed at John's Hopkins on Feb 1, 2023 (MRN: JH-123456). pt reportd rxns to Lisinopril.",
+      "detected_text": "-",
+      "original_label": "DATE",
+      "standardized_label": "DATE",
+      "start": 95,
+      "end": 96,
+      "score": 0.19420039653778076
+    },
+    {
+      "query_id": 356,
+      "query": "Follow-up care for 50yo male John D., post-op knee replacement at County General on 04/23/24 (Insurance: ABC234567)?",
+      "detected_text": "/24",
+      "original_label": "DATE",
+      "standardized_label": "DATE",
+      "start": 89,
+      "end": 92,
+      "score": 0.941412091255188
+    },
+    {
+      "query_id": 85,
+      "query": "What are the latest treatment options for a 60-year-old male diagnosed with prostate cancer, John Smith, who had surgery at St. Joseph's Hospital on April 12th, 2023 (MRN: 987654321)?",
+      "detected_text": "April 12th,",
+      "original_label": "DATE",
+      "standardized_label": "DATE",
+      "start": 149,
+      "end": 160,
+      "score": 0.9998418092727661
+    },
+    {
+      "query_id": 217,
+      "query": "guidelines for pt w/ hx of COPD, John D., latest visit at Johns Hopkins on Jul 7th 2023, medical record 12345-JH needing respiratory therapy options.",
+      "detected_text": "Jul 7th",
+      "original_label": "DATE",
+      "standardized_label": "DATE",
+      "start": 75,
+      "end": 82,
+      "score": 0.9998631477355957
+    },
+    {
+      "query_id": 942,
+      "query": "Guidelines for managing hypertension in a 78yo female, Mary K., with hx of stroke admitted to Central Health on 11/09/2022?",
+      "detected_text": "11",
+      "original_label": "DATE",
+      "standardized_label": "DATE",
+      "start": 112,
+      "end": 114,
+      "score": 0.9999750852584839
+    }
+  ],
+  "EMAIL": [
+    {
+      "query_id": 799,
+      "query": "new protocols for CHF mgmt in elderly pts, esp. those like Mr. John D. who came to General Hospital on Apr 5th 2023. His email is john.doe123@example.com.",
+      "detected_text": "d",
+      "original_label": "EMAIL",
+      "standardized_label": "EMAIL_ADDRESS",
+      "start": 135,
+      "end": 136,
+      "score": 0.25772276520729065
+    },
+    {
+      "query_id": 494,
+      "query": "What are the side effects of incobotulinumtoxinA in a 50-year-old male patient, Peter A., who was seen at Mt. Sinai hospital on February 1st, 2023 (email: peter.a@example.com)?",
+      "detected_text": "a",
+      "original_label": "EMAIL",
+      "standardized_label": "EMAIL_ADDRESS",
+      "start": 161,
+      "end": 162,
+      "score": 0.535453200340271
+    },
+    {
+      "query_id": 86,
+      "query": "Guidelines for managing chronic migraine in a 35-year-old female, Jane E., with a history of hypertension, seen at UCSF on March 5th, 2022. Email her case details to jane.e@example.com.",
+      "detected_text": "j",
+      "original_label": "EMAIL",
+      "standardized_label": "EMAIL_ADDRESS",
+      "start": 166,
+      "end": 167,
+      "score": 0.8206242918968201
+    },
+    {
+      "query_id": 494,
+      "query": "What are the side effects of incobotulinumtoxinA in a 50-year-old male patient, Peter A., who was seen at Mt. Sinai hospital on February 1st, 2023 (email: peter.a@example.com)?",
+      "detected_text": "peter",
+      "original_label": "EMAIL",
+      "standardized_label": "EMAIL_ADDRESS",
+      "start": 155,
+      "end": 160,
+      "score": 0.9206914901733398
+    },
+    {
+      "query_id": 12,
+      "query": "Effectiveness of esomeprazole 40 mg daily for GERD in a 55-year-old with chronic kidney disease, referred by Dr. Sarah P. from Chicago on August 19, 2023 (Email: sarah.p@medsite.com)?",
+      "detected_text": "sarah",
+      "original_label": "EMAIL",
+      "standardized_label": "EMAIL_ADDRESS",
+      "start": 162,
+      "end": 167,
+      "score": 0.997307538986206
+    }
+  ],
+  "HOSP": [
+    {
+      "query_id": 573,
+      "query": "Management options for chronic migraines in a 42-year-old female patient, Mary L., evaluated at the UCSF Medical Center on July 21, 2023 (MRN: UCSF-987654)?",
+      "detected_text": "UCS",
+      "original_label": "HOSP",
+      "standardized_label": "GEOGRAPHIC_LOCATION",
+      "start": 143,
+      "end": 146,
+      "score": 0.34508979320526123
+    },
+    {
+      "query_id": 330,
+      "query": "What are the latest treatment options for a 60-year-old male, Robert S., with metastatic lung cancer, who was seen at Emory University Hospital on January 5th, 2023 (MRN: 12345-EMH)?",
+      "detected_text": "Emory University",
+      "original_label": "HOSP",
+      "standardized_label": "GEOGRAPHIC_LOCATION",
+      "start": 118,
+      "end": 134,
+      "score": 0.9942182898521423
+    },
+    {
+      "query_id": 0,
+      "query": "What is the latest treatment protocol for a 34-year-old female diagnosed with MS like Anna S., previously treated at Methodist Hospital on April 12, 2023?",
+      "detected_text": "Methodist",
+      "original_label": "HOSP",
+      "standardized_label": "GEOGRAPHIC_LOCATION",
+      "start": 117,
+      "end": 126,
+      "score": 0.9994639754295349
+    },
+    {
+      "query_id": 4,
+      "query": "Best practices for managing GERD in a 50-year-old woman, Sarah P., especially post-hysterectomy procedure done at UCLA Medical Center on March 5th, 2021?",
+      "detected_text": "UCLA Medical",
+      "original_label": "HOSP",
+      "standardized_label": "GEOGRAPHIC_LOCATION",
+      "start": 114,
+      "end": 126,
+      "score": 0.9997838735580444
+    },
+    {
+      "query_id": 20,
+      "query": "Guidelines on post-operative care for a 60-year-old male with COPD, Robert Brown, who was treated at St. Francis Hospital on April 14, 2024 (MRN: #SF-998877)?",
+      "detected_text": "Francis",
+      "original_label": "HOSP",
+      "standardized_label": "GEOGRAPHIC_LOCATION",
+      "start": 105,
+      "end": 112,
+      "score": 0.9998949766159058
+    }
+  ],
+  "ID": [
+    {
+      "query_id": 584,
+      "query": "Therapeutic options for a 30-year-old female with refractory epilepsy who visited Dr. Nguyen at Boston Children's Hospital on July 22nd, 2023 (MRN: BCH-111222)?",
+      "detected_text": "22",
+      "original_label": "ID",
+      "standardized_label": null,
+      "start": 156,
+      "end": 158,
+      "score": 0.20159049332141876
+    },
+    {
+      "query_id": 577,
+      "query": "Best practices for managing post-operative infection in a 55-year-old female, Elizabeth T., who underwent surgery at UCLA Medical Center on March 14, 2023 (MRN: UCLA-098765)?",
+      "detected_text": "098765",
+      "original_label": "ID",
+      "standardized_label": null,
+      "start": 166,
+      "end": 172,
+      "score": 0.7277340888977051
+    },
+    {
+      "query_id": 62,
+      "query": "mgmt of hyperlipidemia in 58yo male, John S., seen at NYU Langone on Feb 14th, 2024. Current meds incl atorvastatin. Insurance plan ID: HL-987654.",
+      "detected_text": "HL-98765",
+      "original_label": "ID",
+      "standardized_label": null,
+      "start": 136,
+      "end": 144,
+      "score": 0.8470925688743591
+    },
+    {
+      "query_id": 634,
+      "query": "Comparative effectiveness of atorvastatin vs simvastatin in reducing LDL levels in John Smith, a 58-year-old male patient treated at Texas Health Presbyterian Hospital on 08/22/2023 (MRN: TX108765).",
+      "detected_text": "TX1087",
+      "original_label": "ID",
+      "standardized_label": null,
+      "start": 188,
+      "end": 194,
+      "score": 0.9251542687416077
+    },
+    {
+      "query_id": 622,
+      "query": "Could you provide the latest treatment protocols for chronic kidney disease in a 55yo Asian male, Michael T. seen at Cedar Sinai on February 28th, 2023 (MRN: 99887-6543)?",
+      "detected_text": "99",
+      "original_label": "ID",
+      "standardized_label": null,
+      "start": 158,
+      "end": 160,
+      "score": 0.9996992349624634
+    }
+  ],
+  "LOC": [
+    {
+      "query_id": 431,
+      "query": "What are the latest guidelines for managing hypertension in a 60-year-old African American male, focusing on the impact of the DASH diet as studied in the Framingham Heart Study?",
+      "detected_text": "ingham",
+      "original_label": "LOC",
+      "standardized_label": "GEOGRAPHIC_LOCATION",
+      "start": 159,
+      "end": 165,
+      "score": 0.5607895255088806
+    },
+    {
+      "query_id": 529,
+      "query": "Risk factors for cardiovascular disease in a 50-year-old male, patient of Dr. Steven Harrison, who visited our Newark clinic on December 1, 2022?",
+      "detected_text": "Newark",
+      "original_label": "LOC",
+      "standardized_label": "GEOGRAPHIC_LOCATION",
+      "start": 111,
+      "end": 117,
+      "score": 0.9937359094619751
+    },
+    {
+      "query_id": 60,
+      "query": "Updated JNC guidelines for managing hypertension in a 52-year-old male, Robert Lewis, who lives in Atlanta, GA. His last consultation was on January 10th, 2023. MRN: 123-45-6789.",
+      "detected_text": "GA",
+      "original_label": "LOC",
+      "standardized_label": "GEOGRAPHIC_LOCATION",
+      "start": 108,
+      "end": 110,
+      "score": 0.9992200136184692
+    },
+    {
+      "query_id": 397,
+      "query": "Treatment options for a 70-year-old man named Robert L., admitted to the Kaiser Permanente Medical Center in Santa Clara on April 15th, 2023, for heart failure (MRN: KP-234567)?",
+      "detected_text": "Santa",
+      "original_label": "LOC",
+      "standardized_label": "GEOGRAPHIC_LOCATION",
+      "start": 109,
+      "end": 114,
+      "score": 0.9996115565299988
+    },
+    {
+      "query_id": 71,
+      "query": "Management of atrial fibrillation in a 70-year-old male, Robert Lee, who lives in Sunnyvale, CA, and was diagnosed on April 15th, 2022.",
+      "detected_text": "Sunny",
+      "original_label": "LOC",
+      "standardized_label": "GEOGRAPHIC_LOCATION",
+      "start": 82,
+      "end": 87,
+      "score": 0.9999022483825684
+    }
+  ],
+  "PATIENT": [
+    {
+      "query_id": 38,
+      "query": "rec. mx for pt w/ CAD & hx of MI, reviewed by Dr. Smith at Baylor Med. Center on Feb 2nd 2021. considering Plavix. Contact info is smith.example@baylor.edu.",
+      "detected_text": "ith",
+      "original_label": "PATIENT",
+      "standardized_label": "NAME",
+      "start": 133,
+      "end": 136,
+      "score": 0.44865041971206665
+    },
+    {
+      "query_id": 18,
+      "query": "What is the prognosis for a 67-year-old patient, Mary A., with advanced Alzheimer's who presented at Cleveland Clinic on November 3rd, 2022?",
+      "detected_text": "A",
+      "original_label": "PATIENT",
+      "standardized_label": "NAME",
+      "start": 54,
+      "end": 55,
+      "score": 0.9992424249649048
+    },
+    {
+      "query_id": 74,
+      "query": "Guidelines for managing chronic kidney disease in a 72-year-old female, Alice Davis, resident of 123 Maple Street, Chicago, IL, who was treated on February 14th, 2023 (Site ID: 98765).",
+      "detected_text": "Davis",
+      "original_label": "PATIENT",
+      "standardized_label": "NAME",
+      "start": 78,
+      "end": 83,
+      "score": 0.9994576573371887
+    },
+    {
+      "query_id": 95,
+      "query": "Are there any contraindications for a 32-year-old female with a family history of breast cancer, Amy Turner, given in the consultation notes from Downtown Clinic dated September 12, 2023?",
+      "detected_text": "Amy",
+      "original_label": "PATIENT",
+      "standardized_label": "NAME",
+      "start": 97,
+      "end": 100,
+      "score": 0.9996180534362793
+    },
+    {
+      "query_id": 136,
+      "query": "Current management strategies for atrial fibrillation in a 75-year-old female named Jane A. Doe, seen at St. Mary's Clinic on May 10, 2023?",
+      "detected_text": "Jane A",
+      "original_label": "PATIENT",
+      "standardized_label": "NAME",
+      "start": 84,
+      "end": 90,
+      "score": 0.9997519254684448
+    }
+  ],
+  "PATORG": [
+    {
+      "query_id": 277,
+      "query": "mgmt of T2DM in 67yo male, John S., dx'd 2018, seen at Cleveland Clinic on Jan 15th 2023 (MRN: 87654321). Pt's caregiver contacted via email at johndoe@gmail.com.",
+      "detected_text": "gmail",
+      "original_label": "PATORG",
+      "standardized_label": null,
+      "start": 152,
+      "end": 157,
+      "score": 0.24224667251110077
+    },
+    {
+      "query_id": 73,
+      "query": "What are the side effects of atorvastatin in a 60-year-old male patient, Michael Brown, seen at the Miami Clinic on March 1st, 2023 (Email: mbrown@example.com)?",
+      "detected_text": "example",
+      "original_label": "PATORG",
+      "standardized_label": null,
+      "start": 147,
+      "end": 154,
+      "score": 0.7782235741615295
+    }
+  ],
+  "PHONE": [
+    {
+      "query_id": 117,
+      "query": "rec mgmt for pt w/ hx of CHF, last seen by Dr. Nathan S. at Houston Clinic on 4/22/22. considering adding spironolactone, pt has ins plan #R-987654.",
+      "detected_text": "765",
+      "original_label": "PHONE",
+      "standardized_label": "PHONE_NUMBER",
+      "start": 143,
+      "end": 146,
+      "score": 0.24421820044517517
+    },
+    {
+      "query_id": 858,
+      "query": "best alt. for pt w/ HTN, see hx of Michael T., tx'd at Stanford on Feb 10 2023, doc mentioned amlodipine contraindication, ins: ZY-567890.",
+      "detected_text": "Z",
+      "original_label": "PHONE",
+      "standardized_label": "PHONE_NUMBER",
+      "start": 128,
+      "end": 129,
+      "score": 0.7053082585334778
+    },
+    {
+      "query_id": 793,
+      "query": "Recommended diagnostic tests for a 60-year-old male presenting with symptoms of COPD, seeing Dr. Emily Clark at the county hospital, MRN: 123-45-6789.",
+      "detected_text": "45-6789",
+      "original_label": "PHONE",
+      "standardized_label": "PHONE_NUMBER",
+      "start": 142,
+      "end": 149,
+      "score": 0.8234988451004028
+    },
+    {
+      "query_id": 438,
+      "query": "Side effects of prescribing Eliquis to a 65-year-old male, Jacob L., outpatient visit at Houston Med on July 20, 2023, HBN: 789-456-123?",
+      "detected_text": "789-",
+      "original_label": "PHONE",
+      "standardized_label": "PHONE_NUMBER",
+      "start": 124,
+      "end": 128,
+      "score": 0.8926137089729309
+    },
+    {
+      "query_id": 334,
+      "query": "Tx options for 75yo female DX'd w/ osteoporosis, Mary A., evaluated at Johns Hopkins on 9/15/2023. Also, her phone number is 410-555-1234.",
+      "detected_text": "410",
+      "original_label": "PHONE",
+      "standardized_label": "PHONE_NUMBER",
+      "start": 125,
+      "end": 128,
+      "score": 0.9999507665634155
+    }
+  ],
+  "STAFF": [
+    {
+      "query_id": 438,
+      "query": "Side effects of prescribing Eliquis to a 65-year-old male, Jacob L., outpatient visit at Houston Med on July 20, 2023, HBN: 789-456-123?",
+      "detected_text": "BN",
+      "original_label": "STAFF",
+      "standardized_label": "NAME",
+      "start": 120,
+      "end": 122,
+      "score": 0.5174239873886108
+    },
+    {
+      "query_id": 592,
+      "query": "Post-op care protocol for pt w/ hip replacement, seen at Jefferson Clinic under Dr. Andrew L. on Jun 2, 2023. MRN: #JCL12345. worried about poss. infection.",
+      "detected_text": "Andrew",
+      "original_label": "STAFF",
+      "standardized_label": "NAME",
+      "start": 84,
+      "end": 90,
+      "score": 0.9998075366020203
+    },
+    {
+      "query_id": 99,
+      "query": "side efects of prednisone in treating a 23yo female w/ SLE, per consult w/ Dr. Clara Bennett, at River Valley Clinic on Jan 2nd, 2023, pt had MRN: RV123456.",
+      "detected_text": "Clara",
+      "original_label": "STAFF",
+      "standardized_label": "NAME",
+      "start": 79,
+      "end": 84,
+      "score": 0.9999097585678101
+    },
+    {
+      "query_id": 722,
+      "query": "Recommended treatment for a 60-year-old female with RA, seen by Dr. Samantha Brown at Cincinnati General on February 2nd, 2024. Her MRN is CG-123987.",
+      "detected_text": "Samantha",
+      "original_label": "STAFF",
+      "standardized_label": "NAME",
+      "start": 68,
+      "end": 76,
+      "score": 0.9999374151229858
+    },
+    {
+      "query_id": 773,
+      "query": "Contraindications for aspirin in an 88-year-old male with a history of GI bleeding, noted under the care of Dr. Emily White at Memorial Clinic, San Francisco, on Jan 21st, 2021?",
+      "detected_text": "White",
+      "original_label": "STAFF",
+      "standardized_label": "NAME",
+      "start": 118,
+      "end": 123,
+      "score": 0.9999583959579468
+    }
+  ]
+}

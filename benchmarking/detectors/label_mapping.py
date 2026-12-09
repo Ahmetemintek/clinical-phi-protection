@@ -33,6 +33,16 @@ DETECTOR_LABEL_MAPPINGS: dict[str, dict[str, str]] = {
         "US_SSN": "SOCIAL_SECURITY_NUMBER",
         "IP_ADDRESS": "IP_ADDRESS",
     },
+    # ID, AGE, PATORG and OTHERPHI are left unmapped.
+    "obi_roberta": {
+        "PATIENT": "NAME",
+        "STAFF": "NAME",
+        "DATE": "DATE",
+        "LOC": "GEOGRAPHIC_LOCATION",
+        "HOSP": "GEOGRAPHIC_LOCATION",  # provisional: ASQ-PHI annotates hospitals as locations
+        "PHONE": "PHONE_NUMBER",
+        "EMAIL": "EMAIL_ADDRESS",
+    },
 }
 
 

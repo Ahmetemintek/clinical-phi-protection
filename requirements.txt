@@ -5,3 +5,8 @@ Pygments==2.21.0
 pytest==9.2.0
 
 presidio-analyzer==2.2.366
+
+# OBI DeID RoBERTa (CPU). torch 2.2.2 is the last release with Intel Mac wheels; it needs numpy<2.
+torch==2.2.2
+transformers==4.57.6
+numpy==1.26.4

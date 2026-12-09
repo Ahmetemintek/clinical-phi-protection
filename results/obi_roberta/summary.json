@@ -1,0 +1,41 @@
+{
+  "detector": "obi_roberta",
+  "dataset": {
+    "total_records": 1051,
+    "phi_positive_records": 832,
+    "hard_negative_records": 219,
+    "records_with_predictions": 1028,
+    "records_without_predictions": 23
+  },
+  "predictions": {
+    "total": 7103,
+    "by_original_label": {
+      "DATE": 1742,
+      "HOSP": 1548,
+      "PATIENT": 1400,
+      "AGE": 878,
+      "ID": 746,
+      "PHONE": 263,
+      "LOC": 257,
+      "STAFF": 203,
+      "EMAIL": 42,
+      "PATORG": 24
+    },
+    "by_standardized_label": {
+      "GEOGRAPHIC_LOCATION": 1805,
+      "DATE": 1742,
+      "UNMAPPED": 1648,
+      "NAME": 1603,
+      "PHONE_NUMBER": 263,
+      "EMAIL_ADDRESS": 42
+    },
+    "mapped": 5455,
+    "unmapped": 1648,
+    "on_hard_negative_records": 278
+  },
+  "latency_ms": {
+    "mean": 145.5522811522226,
+    "p50": 138.4854850039119,
+    "p95": 190.57117350166664
+  }
+}
